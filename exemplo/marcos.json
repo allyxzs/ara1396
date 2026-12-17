@@ -1,0 +1,9 @@
+{
+  "theme": "web",
+  "milestones": [
+    {"year": 1993, "title": "Pictures join the text", "story": "A graphical browser puts images inside the page.", "tags": ["web"], "source": "archive.example/browser"},
+    {"year": 1989, "title": "A proposal for linked documents", "story": "Hypertext over the network: documents that point at each other.", "tags": ["web"], "source": "archive.example/proposal"},
+    {"year": 1998, "title": "Search becomes a front door", "story": "Ranking the exploding web replaces remembering addresses.", "tags": ["search", "web"], "source": "archive.example/search"},
+    {"year": 1971, "title": "The @ sign finds a job", "story": "Electronic mail gets its familiar address format.", "tags": ["communication"], "source": "archive.example/mail"}
+  ]
+}
